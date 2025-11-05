@@ -171,3 +171,5 @@ CREATE TABLE IF NOT EXISTS sales(
     rating FLOAT(2, 1)
 );
 ```
+## Created an interactive dashboard for Walmart data analysis
+<img width="879" height="486" alt="Walmart Sales Dashboard" src="https://github.com/user-attachments/assets/218e88ec-5ef4-4497-a70a-3c5f130476f0" />
